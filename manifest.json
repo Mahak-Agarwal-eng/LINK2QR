@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "Link2QR Pro",
+    "version": "1.0.0",
+    "description": "Generate custom-sized QR codes instantly from any text or link.",
+    "permissions": [],
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "qr.png",
+        "default_title": "Link2QR Pro"
+    },
+    "icons": {
+        "128": "qr.png"
+    }
+}
